@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Guddakar | ECE + Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body data-focus="both">
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#top" aria-label="Go to top">NG</a>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false">
+        Menu
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let&#39;s Talk</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section reveal" id="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">ECE Graduate · Software Engineer</p>
+          <h1>Nikhil Guddakar</h1>
+          <p class="lead">
+            Java Full-Stack developer with an ECE background, building reliable backend systems
+            and designing RF/IoV hardware with simulation-driven optimization.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button ghost" href="resume.pdf" download>Download Resume</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Bangalore, India</span>
+            </div>
+            <div>
+              <span class="meta-label">CGPA</span>
+              <span class="meta-value">8.24 / 10</span>
+            </div>
+            <div>
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Software + RF/IoV</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="signal-card">
+            <div class="signal-header">
+              <p class="eyebrow">Quick Highlights</p>
+              <span class="badge">Open to Roles</span>
+            </div>
+            <div class="signal-body">
+              <div class="signal-track" data-track="software">
+                <h3>Software Engineering</h3>
+                <p>Java, Spring Boot, REST APIs, React, PostgreSQL, Docker.</p>
+              </div>
+              <div class="signal-track" data-track="electronics">
+                <h3>Electronics &amp; RF</h3>
+                <p>Vivaldi antenna design, HFSS simulation, 5G/IoV performance tuning.</p>
+              </div>
+            </div>
+            <div class="signal-footer">
+              <p>
+                Available for roles that blend systems thinking, backend engineering, and
+                hardware-aware product development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section focus reveal" id="about">
+      <div class="section-header">
+        <p class="eyebrow">About</p>
+        <h2>About Me</h2>
+        <p class="section-lead">
+          I combine full-stack development with electronics engineering. Toggle to view my
+          software profile, electronics profile, or both together.
+        </p>
+      </div>
+      <div class="focus-switch" role="tablist" aria-label="Profile focus switch">
+        <button class="switch-btn is-active" data-focus="both" aria-pressed="true">Full Profile</button>
+        <button class="switch-btn" data-focus="software" aria-pressed="false">Software</button>
+        <button class="switch-btn" data-focus="electronics" aria-pressed="false">Electronics</button>
+      </div>
+      <div class="track-grid">
+        <article class="track-card" data-track="software">
+          <h3>Software Systems</h3>
+          <ul class="checklist">
+            <li>Java + Spring Boot backends with REST APIs and MVC architecture.</li>
+            <li>React-driven UI, responsive design, and API-driven frontends.</li>
+            <li>Databases: MySQL, PostgreSQL, MongoDB with optimized access patterns.</li>
+            <li>Tooling: Docker, Git, Postman for repeatable delivery workflows.</li>
+          </ul>
+        </article>
+        <article class="track-card" data-track="electronics">
+          <h3>Electronics &amp; RF</h3>
+          <ul class="checklist">
+            <li>Designed a dual-polarized MIMO Vivaldi antenna for 5G/IoV.</li>
+            <li>Metamaterial-based optimization to improve gain and bandwidth.</li>
+            <li>HFSS simulation with geometry and material parameter tuning.</li>
+            <li>Hardware problem-solving that aligns with system-level requirements.</li>
+          </ul>
+        </article>
+        <article class="track-card bridge" data-track="bridge">
+          <h3>Bridge Mindset</h3>
+          <p>
+            I translate hardware constraints into scalable software decisions, and I use data
+            engineering discipline to make RF designs repeatable, testable, and deployment-ready.
+          </p>
+          <div class="bridge-tags">
+            <span>Systems Thinking</span>
+            <span>Performance Tuning</span>
+            <span>Reliability</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projects">
+      <div class="section-header">
+        <p class="eyebrow">Projects</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-track="software">
+          <div class="project-head">
+            <span class="pill">Software</span>
+            <span class="pill alt">Cloud IDE</span>
+          </div>
+          <h3>CodeSphere IDE</h3>
+          <p>
+            Built and deployed a cloud-based IDE with secure multi-user authentication,
+            isolated workspaces, and multi-language execution (Java, Python, JS, C/C++, Go, C#).
+          </p>
+          <ul class="project-highlights">
+            <li>Stack: Java, Spring Boot, React, PostgreSQL, Docker.</li>
+            <li>Backend hardening, automated testing, and optimized container resources.</li>
+          </ul>
+        </article>
+        <article class="project-card" data-track="software">
+          <div class="project-head">
+            <span class="pill">Software</span>
+            <span class="pill alt">ML Pipeline</span>
+          </div>
+          <h3>Instagram Sentiment Analysis</h3>
+          <p>
+            Built a sentiment pipeline for Instagram hashtags with automated extraction,
+            deep-learning training, and MongoDB persistence for faster retrieval.
+          </p>
+          <ul class="project-highlights">
+            <li>Stack: Python, TensorFlow, Keras, Playwright, MongoDB, TextBlob.</li>
+            <li>Focused on preprocessing, model evaluation, and system reliability.</li>
+          </ul>
+        </article>
+        <article class="project-card" data-track="electronics">
+          <div class="project-head">
+            <span class="pill">Electronics</span>
+            <span class="pill alt">RF Design</span>
+          </div>
+          <h3>Dual-Polarized MIMO Vivaldi Antenna</h3>
+          <p>
+            Designed a metamaterial-based antenna for 5G/IoV communication, improving
+            gain and bandwidth through geometry optimization and material tuning.
+          </p>
+          <ul class="project-highlights">
+            <li>Tooling: HFSS simulation and performance validation.</li>
+            <li>Outcome: high-performance antenna design for IoV reliability.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience reveal" id="experience">
+      <div class="section-header">
+        <p class="eyebrow">Experience</p>
+        <h2>Internships</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-role">
+            <h3>Java Full Stack Development Intern</h3>
+            <span>JSpiders Rajajinagar · Bangalore</span>
+          </div>
+          <p class="timeline-date">Jul 2025 – Feb 2026</p>
+          <ul>
+            <li>Built end-to-end web apps using Java, Spring Boot, React.js, and MySQL.</li>
+            <li>Developed REST APIs, integrated databases, and designed responsive UI components.</li>
+          </ul>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-role">
+            <h3>AI-ML Engineering Intern</h3>
+            <span>Rooman Technologies · Bangalore</span>
+          </div>
+          <p class="timeline-date">Sep 2024 – Mar 2025</p>
+          <ul>
+            <li>Worked on AI/ML projects with Python, focusing on preprocessing and model training.</li>
+            <li>Improved model performance through debugging and evaluation workflows.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills reveal" id="skills">
+      <div class="section-header">
+        <p class="eyebrow">Skills</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-card">
+          <h3>Software</h3>
+          <div class="skill-pills">
+            <span>Java</span>
+            <span>Python</span>
+            <span>Spring Boot</span>
+            <span>JDBC</span>
+            <span>Hibernate</span>
+            <span>REST APIs</span>
+            <span>React.js</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>MySQL</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>Docker</span>
+            <span>Git</span>
+            <span>Postman</span>
+            <span>SDLC</span>
+            <span>OOPs</span>
+            <span>DSA</span>
+            <span>Microservices</span>
+            <span>MVC</span>
+          </div>
+        </div>
+        <div class="skills-card">
+          <h3>Electronics &amp; RF</h3>
+          <div class="skill-pills">
+            <span>Vivaldi Antenna Design</span>
+            <span>Dual-Polarized MIMO</span>
+            <span>Metamaterials</span>
+            <span>HFSS Simulation</span>
+            <span>5G / IoV Systems</span>
+            <span>Gain &amp; Bandwidth Optimization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education reveal" id="education">
+      <div class="section-header">
+        <p class="eyebrow">Education</p>
+        <h2>Education</h2>
+      </div>
+      <div class="education-card">
+        <div>
+          <h3>Dr. T. Thimmaiah Institute of Technology</h3>
+          <p>KGF, Karnataka · Dec 2021 – Jun 2025</p>
+        </div>
+        <div class="education-score">
+          <span class="meta-label">CGPA</span>
+          <span class="meta-value">8.24 / 10</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <div class="section-header">
+        <p class="eyebrow">Contact</p>
+        <h2>Contact</h2>
+        <p class="section-lead">
+          Open to software engineering, RF/IoV, and hybrid roles.
+        </p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-info">
+          <p><span>Email</span><a href="mailto:nikhilguddakar.work@gmail.com">nikhilguddakar.work@gmail.com</a></p>
+          <p><span>Phone</span><a href="tel:+919880111073">+91 98801 11073</a></p>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="https://github.com/NikhilGuddakar" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button ghost" href="https://www.linkedin.com/in/nikhilguddakar" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span class="year"></span> Nikhil Guddakar. Crafted for both software and electronics roles.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
